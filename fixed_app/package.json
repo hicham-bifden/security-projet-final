@@ -1,0 +1,20 @@
+{
+  "name": "fixed-app",
+  "version": "1.0.0",
+  "description": "Application web sécurisée - TP Sécurité",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["security", "xss", "fixed", "tp"],
+  "author": "Étudiant",
+  "license": "MIT"
+}
